@@ -6,6 +6,7 @@ export default {
     orders: 'Orders',
     finance: 'Finance',
     demandForecast: 'Demand Forecast',
+    restocking: 'Restocking',
     companyName: 'Catalyst Components',
     subtitle: 'Inventory Management System'
   },
@@ -125,8 +126,12 @@ export default {
       totalValue: 'Total Value',
       status: 'Status',
       expectedDelivery: 'Expected Delivery',
-      actualDelivery: 'Actual Delivery'
-    }
+      actualDelivery: 'Actual Delivery',
+      leadTime: 'Lead Time',
+      submitted: 'Submitted'
+    },
+    submittedOrders: 'Submitted Orders',
+    noSubmittedOrders: 'No restocking orders have been submitted yet'
   },
 
   // Finance/Spending
@@ -188,6 +193,36 @@ export default {
     }
   },
 
+  // Restocking
+  restocking: {
+    title: 'Restocking',
+    description: 'Allocate budget to restock items based on demand forecasts',
+    budget: 'Budget',
+    warehouse: 'Warehouse',
+    allocated: 'Allocated',
+    remaining: 'Remaining',
+    leadTime: 'Lead Time',
+    days: 'days',
+    expectedDelivery: 'Expected Delivery',
+    recommendations: 'Restocking Recommendations',
+    placeOrder: 'Place Order',
+    placing: 'Placing Order...',
+    success: 'Order {orderNumber} submitted for {total}, arriving {date}.',
+    viewOrders: 'View Orders',
+    noItems: 'No items can be restocked within the current budget',
+    skipped: 'Skipped (over budget)',
+    table: {
+      sku: 'SKU',
+      item: 'Item',
+      trend: 'Trend',
+      forecast: 'Forecast',
+      onHand: 'On Hand',
+      quantity: 'Quantity',
+      unitCost: 'Unit Cost',
+      lineTotal: 'Line Total'
+    }
+  },
+
   // Filters
   filters: {
     timePeriod: 'Time Period',
@@ -204,6 +239,7 @@ export default {
     shipped: 'Shipped',
     processing: 'Processing',
     backordered: 'Backordered',
+    submitted: 'Submitted',
     inStock: 'In Stock',
     lowStock: 'Low Stock',
     adequate: 'Adequate'
